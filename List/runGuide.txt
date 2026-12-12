@@ -1,0 +1,8 @@
+run these from dsa-java\List\
+
+javac -d out src\*.java
+
+javac -cp out -d out SimpleTesting\*.java
+
+java -cp out ArrayListTest
+

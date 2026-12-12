@@ -1,5 +1,3 @@
-// package dsa.List;
-
 public class ArrayList1 {
     private int[] data;
     private int size;
